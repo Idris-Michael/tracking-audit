@@ -1,6 +1,8 @@
 # tracking-audit
 
-[![CI](https://github.com/Idris-Michael/tracking-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/Idris-Michael/tracking-audit/actions/workflows/ci.yml)
+[![CI](https://github.com/Idris-Michael/tracking-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/Idris-Michael/tracking-audit/actions/workflows/ci.yml) ![Ecosystem: Antigravity / Studio](https://img.shields.io/badge/ecosystem-Antigravity%20%2F%20Studio-4285F4)
+
+> **Sandbox mode:** Partly. Audits run locally in a headless browser; the Terraform is validated offline, not deployed.
 
 A pre-sales tracking audit. One clean page load in a headless browser, before any cookie banner is
 touched, then a scorecard for Google Tag Manager, GA4 (including server-side endpoints), Consent Mode
